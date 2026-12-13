@@ -1,0 +1,32 @@
+[
+    {
+      "question": "What is the total marks weightage for Summative Assessment across Term-I and Term-II?",
+      "expected_source": "Syllabus-SS-X-2012.pdf",
+      "expected_page": 1
+    },
+    {
+      "question": "In Sub-unit 1.1, which theme is compulsory and how many themes must students choose?",
+      "expected_source": "Syllabus-SS-X-2012.pdf",
+      "expected_page": 2
+    },
+    {
+      "question": "Which two cities are used as case studies for Urbanization and urban lives?",
+      "expected_source": "Syllabus-SS-X-2012.pdf",
+      "expected_page": 3
+    },
+    {
+      "question": "How many marks are allotted for Map Work in Unit 2 India Resources and their Development?",
+      "expected_source": "Syllabus-SS-X-2012.pdf",
+      "expected_page": 4
+    },
+    {
+      "question": "Which three Indian states are used in the case study for The Story of Development?",
+      "expected_source": "Syllabus-SS-X-2012.pdf",
+      "expected_page": 6
+    },
+    {
+      "question": "Which textbook is prescribed for Disaster Management and how many periods are allotted to Unit 5?",
+      "expected_source": "Syllabus-SS-X-2012.pdf",
+      "expected_page": 8
+    }
+  ] 
